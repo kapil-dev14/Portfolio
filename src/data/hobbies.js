@@ -7,7 +7,7 @@ export const hobbies = [
   {
     topic: "football",
     title: "Football",
-    detail: "A match, a good game, and a favourite club.",
+    detail: "A match, a good game, and a favourite club ManCity.",
   },
   {
     topic: "music",
@@ -17,6 +17,6 @@ export const hobbies = [
   {
     topic: "books",
     title: "Novels",
-    detail: "Norwegian Wood, The Alchemist, Eklo.",
+    detail: "Karodaun Kasturi , 1984 , Eklo.",
   },
 ];
