@@ -30,6 +30,14 @@ export default function Contact() {
         >
           My blog
         </a>
+        <a
+          href="https://www.instagram.com/_kdb._.14/"
+          target="_blank"
+          rel="noopener"
+          className="ink-link"
+        >
+          Instagram
+        </a>
       </div>
     </section>
   );
